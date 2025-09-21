@@ -1,0 +1,217 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+body {
+font-family: Arial, sans-serif;
+background: #000931;
+background-image: url(Images/background.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+background-position: 100%;
+color: #333;
+max-width: 980px;
+margin: 0 auto;
+padding: 20px;
+}
+
+
+.navbar {
+background: #2c3e50;
+backdrop-filter: blur (10px);
+color: #fff;
+display: flex;
+align-items: center;
+justify-content: space-between;
+border-radius: 8px;
+padding: 14px 18px;
+position: relative;
+margin-bottom: 30px;
+}
+
+.navbar-brand {
+font-size: 35px;
+font-weight: bold;
+font-family: Copperplate, Papyrus, fantasy;
+}
+
+.navbar-links {
+list-style: none;
+display: flex;
+gap: 20px;
+}
+
+.navbar-links li a {
+color: #fff;
+text-decoration: none;
+padding: 8px 12px;
+transition: background 0.3s, color 0.3s;
+}
+
+.navbar-links li a:hover {
+background: #99acfd;
+color: #2c3e50;
+border-radius: 6px;
+}
+
+
+.nav-toggle-label {
+display: none;
+flex-direction: column;
+cursor: pointer;
+}
+.nav-toggle-label span {
+width: 25px;
+height: 3px;
+background: #fff;
+margin: 4px 0;
+display: block;
+border-radius: 3px;
+}
+.nav-toggle {
+display: none;
+}
+
+@media (max-width: 700px) {
+.navbar {
+flex-wrap: wrap;
+}
+.navbar-links {
+display: none;
+flex-direction: column;
+width: 100%;
+background: #34495e;
+position: absolute;
+left: 0;
+top: 56px;
+border-radius: 0 0 8px 8px;
+padding: 0;
+}
+.navbar-links li {
+text-align: center;
+width: 100%;
+border-bottom: 1px solid #2c3e50;
+}
+.nav-toggle-label {
+display: flex;
+}
+.nav-toggle:checked + .navbar-links {
+display: flex;
+}
+}
+
+
+header, section, footer {
+background: #fff;
+border-radius: 8px;
+margin-bottom: 22px;
+box-shadow: 0 1px 4px rgba(44,62,80,0.08);
+padding: 26px;
+}
+
+header h1 {
+color: #2c3e50;
+font-size: 2.2em;
+margin-bottom: 6px;
+font-family: fantasy, monospace;
+}
+section h2 {
+color: #3498db;
+margin-bottom: 14px;
+font-family:monospace;
+}
+ul {
+list-style-type: none;
+padding-left: 12px;
+list-style-type: disc;
+list-style-type: circle;
+}
+ul li {
+margin-bottom: 10px;
+position: relative;
+}
+ul li::before {
+color: #2c3e50;
+position: absolute;
+left: -18px;
+}
+
+#limarker::marker {
+  color: #000931;
+  content: "(}{) ";
+}
+
+.container {
+    display: flex;
+    column-gap: 20px;
+    padding: 5px; 
+    justify-content: center;
+    
+}
+.imagebox {
+    display: flex;
+    column-gap: 20px;
+    padding: 5px; 
+    justify-content: center;
+    
+}
+
+#hobbs {
+    width: 240px;
+}
+
+#myhobbs {
+    width: 680px;
+}
+
+#img1 {
+    width: 210px;
+    height: 270px;
+}
+
+#img2 {
+    width: 550px;
+    height: 430px;
+    place-items: center;
+    width: 100%;
+}
+
+#sweetpa {
+    font-family: Copperplate, Papyrus, fantasy;
+}
+
+footer {
+text-align: center;
+font-size: 1em;
+background: #2c3e50;
+color: #fff;
+margin-top: 22px;
+}
+
+#linkimg {
+    width: 60px;
+    height: 60px;
+    place-items: center;
+    padding: 10px;
+}
+
+.img-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+.footertext {
+    justify-content: center;
+}
+
+#fimage {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
